@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Trafalgar — Landing Page</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">Trafalgar</a>
+      <nav class="nav" id="mainNav">
+        <ul class="nav-list">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a class="btn-primary" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Helping you live a healthier, happier life</h1>
+          <p>Our platform connects you with trusted healthcare professionals and personalised care. Expert support, right where you need it.</p>
+          <div class="hero-ctas">
+            <a class="btn-primary large" href="#services">Our Services</a>
+            <a class="btn-ghost large" href="#about">Learn More</a>
+          </div>
+        </div>
+        <div class="hero-media" aria-hidden="true">
+          <!-- simple illustrative SVG -->
+          <svg viewBox="0 0 400 300" class="hero-illustration" xmlns="http://www.w3.org/2000/svg" role="img">
+            <rect width="100%" height="100%" rx="16" fill="#F5F8FB"/>
+            <circle cx="120" cy="120" r="60" fill="#E8F1FF"/>
+            <rect x="200" y="60" width="140" height="160" rx="12" fill="#DFF3EE"/>
+            <text x="50%" y="90%" dominant-baseline="middle" text-anchor="middle" font-size="14" fill="#6B7280">Illustration</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section services">
+      <div class="container">
+        <h2 class="section-title">Our Services</h2>
+        <p class="section-sub">Quality care with modern tools and a human touch.</p>
+        <div class="cards">
+          <article class="card">
+            <h3>Find a Doctor</h3>
+            <p>Search and book appointments with verified doctors in minutes.</p>
+            <a class="card-link" href="#">Explore →</a>
+          </article>
+          <article class="card">
+            <h3>Online Consultation</h3>
+            <p>Secure video calls with specialists from the comfort of home.</p>
+            <a class="card-link" href="#">Explore →</a>
+          </article>
+          <article class="card">
+            <h3>Health Checkups</h3>
+            <p>Comprehensive packages tailored for your needs.</p>
+            <a class="card-link" href="#">Explore →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section about">
+      <div class="container about-inner">
+        <div class="about-media">
+          <img src="assets/about.jpg" alt="About Trafalgar" />
+        </div>
+        <div class="about-copy">
+          <h2>About Trafalgar</h2>
+          <p>Trafalgar brings healthcare and wellness together. We combine technology and caring professionals to deliver excellent patient experiences across the globe.</p>
+          <ul class="about-list">
+            <li>Experienced professionals</li>
+            <li>Secure and private</li>
+            <li>24/7 support</li>
+          </ul>
+          <a class="btn-primary" href="#contact">Get Started</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="section testimonials">
+      <div class="container">
+        <h2 class="section-title">What our customers say</h2>
+        <div class="testimonials-grid">
+          <blockquote class="testimonial">
+            <p>"Excellent experience — the doctor was kind and the booking process was smooth."</p>
+            <footer>— Sarah J.</footer>
+          </blockquote>
+          <blockquote class="testimonial">
+            <p>"Fast, reliable, and the telemedicine feature saved me a lot of time."</p>
+            <footer>— Michael R.</footer>
+          </blockquote>
+          <blockquote class="testimonial">
+            <p>"Very helpful support and clear follow-ups after my appointment."</p>
+            <footer>— Amina K.</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog -->
+    <section id="blog" class="section blog">
+      <div class="container">
+        <h2 class="section-title">Latest Articles</h2>
+        <div class="blog-grid">
+          <article class="post">
+            <img src="assets/blog1.jpg" alt="post1" />
+            <h3>5 Tips for Better Sleep</h3>
+            <p>Learn practical strategies to improve sleep quality and daily energy levels.</p>
+            <a class="card-link" href="#">Read more →</a>
+          </article>
+          <article class="post">
+            <img src="assets/blog2.jpg" alt="post2" />
+            <h3>How to Manage Stress</h3>
+            <p>Effective techniques for stress reduction that you can implement today.</p>
+            <a class="card-link" href="#">Read more →</a>
+          </article>
+          <article class="post">
+            <img src="assets/blog3.jpg" alt="post3" />
+            <h3>Nutrition for Busy People</h3>
+            <p>Quick, healthy meal ideas that fit into a hectic schedule.</p>
+            <a class="card-link" href="#">Read more →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact anchor for CTA -->
+    <section id="contact" class="section contact-cta">
+      <div class="container cta-inner">
+        <h2>Ready to get started?</h2>
+        <p>Sign up and get personalized healthcare support in minutes.</p>
+        <a class="btn-primary large" href="#">Sign Up</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <a class="brand" href="#">Trafalgar</a>
+        <p>© 2025 Trafalgar. All rights reserved.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Careers</a></li>
+          <li><a href="#blog">Blog</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>support@trafalgar.example</p>
+        <p>+880 1234 567890</p>
+      </div>
+    </div>
+  </footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
